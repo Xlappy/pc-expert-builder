@@ -1,0 +1,5 @@
+{
+  "name": "PC Expert Builder",
+  "description": "An intelligent PC configuration expert system that selects compatible components based on budget and usage scenarios.",
+  "requestFramePermissions": []
+}
